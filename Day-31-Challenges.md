@@ -12,6 +12,12 @@ Output:
 
 challenge 1
 
+= = = = Music App = = = =
+
+      Radio Gaga
+      Queen
+PREV NEXT PAUSE
+
 
 
 
